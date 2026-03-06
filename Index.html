@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head ```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Punjabi Clothing House | Traditional Elegance Meets Modern Style</title>
+   <script src="https://cdn.tailwindcss.com"></script>
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+   <script src="https://unpkg.com/lucide@latest"></script>
+   <style>
+       :root {
+           --primary-gold: #D4AF37;
+           --deep-maroon: #800020;
+           --warm-cream: #FDF5E6;
+           --charcoal: #2C2C2C;
+       }
+       
+       body {
+           font-family: 'Lato', sans-serif;
+           background-color: var(--warm-cream);
+           overflow-x: hidden;
+       }
+       
+       h1, h2, h3, .serif-font {
+           font-family: 'Playfair Display', serif;
+       }
+       
+       .script-font {
+           font-family: 'Great Vibes', cursive;
+       }
+       
+       /* Custom Scrollbar */
+       ::-webkit-scrollbar {
+           width: 8px;
+       }
+       ::-webkit-scrollbar-track {
+           background: var(--warm-cream);
+       }
+       ::-webkit-scrollbar-thumb {
+           background: var(--deep-maroon);
+           border-radius: 4px;
+       }
+       
+       /* Animations */
+       @keyframes float {
+           0%, 100% { transform: translateY(0px); }
+           50% { transform: translateY(-20px); }
+       }
+       
+       @keyframes shimmer {
+           0% { background-position: -1000px 0; }
+           100% { background-position: 1000px 0; }
+       }
+       
+       @keyframes fadeInUp {
+           from {
+               opacity: 0;
+               transform: translateY(30px);
+           }
+           to {
+               opacity: 1;
+               transform: translateY(0);
+           }
+       }
+       
+       .animate-float {
+           animation: float 6s ease-in-out infinite;
+       }
+       
+       .shimmer-effect {
+           background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+           background-size: 1000px 100%;
+           animation: shimmer 2s infinite linear;
+       }
+       
+       .fade-in-up {
+           animation: fadeInUp 0.8s ease-out forwards;
+       }
+       
+       /* Hover Effects */
+       .hover-lift {
+           transition: transform 0.3s ease, box-shadow 0.3s ease;
+       }
+       .hover-lift:hover {
+           transform: translateY(-10px);
+           box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+       }
+       
+       /* Phulkari Pattern Background */
+       .phulkari-pattern {
+           background-image: 
+               radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+               radial-gradient(circle at 80% 80%, rgba(128, 0, 32, 0.05) 0%, transparent 50%);
+       }
+       
+       /* Smooth Scroll */
+       html {
+           scroll-behavior: smooth;
+       }
+       
+       /* Navigation Blur */
+       .nav-blur {
+           backdrop-filter: blur(10px);
+           background: rgba(253, 245, 230, 0.9);
+       }
+       
+       /* Product Card Overlay */
+       .product-overlay {
+           background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+       }
+       
+       /* Custom Button Styles */
+       .btn-primary {
+           background: linear-gradient(135deg, var(--deep-maroon), #a03040);
+           transition: all 0.3s ease;
+       }
+       .btn-primary:hover {
+           transform: scale(1.05);
+           box-shadow: 0 10px 30px rgba(128, 0, 32, 0.3);
+       }
+       
+       .btn-gold {
+           background: linear-gradient(135deg, var(--primary-gold), #B8941F);
+           transition: all 0.3s ease;
+       }
+       .btn-gold:hover {
+           transform: scale(1.05);
+           box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+       }
+       
+       /* Image Mask */
+       .elegant-mask {
+           mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+           -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+       }
+       
+       /* Text Reveal Animation */
+       .reveal-text {
+           position: relative;
+           overflow: hidden;
+       }
+       .reveal-text::after {
+           content: '';
+           position: absolute;
+           top: 0;
+           left: 0;
+           width: 100%;
+           height: 100%;
+           background: var(--primary-gold);
+           transform: translateX(-100%);
+           animation: reveal 1s ease forwards;
+       }
+       @keyframes reveal {
+           to { transform: translateX(100%); }
+       }
+   </style>
+</head>
+<body class="phulkari-pattern text-gray-800">
+
+   <!-- Navigation -->
+   <nav class="fixed w-full z-50 nav-blur border-b border-yellow-600/20 transition-all duration-300" id="navbar">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="flex justify-between items-center h-20">
+               <!-- Logo -->
+               <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                   <div class="w-12 h-12 rounded-full bg-gradient-to-br from-yellow-600 to-yellow-800 flex items-center justify-center text-white font-bold text-xl serif-font border-2 border-yellow-400">
+                       P
+                   </div>
+                   <div class="flex flex-col">
+                       <span class="text-2xl font-bold text-gray-900 serif-font tracking-wide">Punjabi Clothing House</span>
+                       <span class="text-xs text-yellow-700 tracking-widest uppercase">Est. 1995</span>
+                   </div>
+               </div>
+
+               <!-- Desktop Menu -->
+               <div class="hidden md:flex items-center space-x-8">
+                   <a href="#home" class="text-gray-800 hover:text-yellow-700 font-medium transition-colors relative group">
+                       Home
+                       <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-600 transition-all group-hover:w-full"></span>
+                   </a>
+                   <a href="#collections" class="text-gray-800 hover:text-yellow-700 font-medium transition-colors relative group">
+                       Collections
+                       <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-600 transition-all group-hover:w-full"></span>
+                   </a>
+                   <a href="#new-arrivals" class="text-gray-800 hover:text-yellow-700 font-medium transition-colors relative group">
+                       New Arrivals
+                       <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-600 transition-all group-hover:w-full"></span>
+                   </a>
+                   <a href="#about" class="text-gray-800 hover:text-yellow-700 font-medium transition-colors relative group">
+                       Our Story
+                       <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-600 transition-all group-hover:w-full"></span>
+                   </a>
+                   <a href="#contact" class="text-gray-800 hover:text-yellow-700 font-medium transition-colors relative group">
+                       Contact
+                       <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-600 transition-all group-hover:w-full"></span>
+                   </a>
+               </div>
+
+               <!-- Icons -->
+               <div class="flex items-center space-x-4">
+                   <button class="p-2 hover:bg-yellow-100 rounded-full transition-colors" onclick="toggleSearch()">
+                       <i data-lucide="search" class="w-5 h-5 text-gray-700"></i>
+                   </button>
+                   <button class="p-2 hover:bg-yellow-100 rounded-full transition-colors relative" onclick="toggleCart()">
+                       <i data-lucide="shopping-bag" class="w-5 h-5 text-gray-700"></i>
+                       <span id="cart-count" class="absolute -top-1 -right-1 bg-red-800 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+                   </button>
+                   <button class="md:hidden p-2 hover:bg-yellow-100 rounded-full transition-colors" onclick="toggleMobileMenu()">
+                       <i data-lucide="menu" class="w-6 h-6 text-gray-700"></i>
+                   </button>
+               </div>
+           </div>
+       </div>
+
+       <!-- Mobile Menu -->
+       <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+           <div class="px-4 pt-2 pb-6 space-y-2">
+               <a href="#home" class="block px-3 py-2 text-gray-800 hover:bg-yellow-50 rounded-md">Home</a>
+               <a href="#collections" class="block px-3 py-2 text-gray-800 hover:bg-yellow-50 rounded-md">Collections</a>
+               <a href="#new-arrivals" class="block px-3 py-2 text-gray-800 hover:bg-yellow-50 rounded-md">New Arrivals</a>
+               <a href="#about" class="block px-3 py-2 text-gray-800 hover:bg-yellow-50 rounded-md">Our Story</a>
+               <a href="#contact" class="block px-3 py-2 text-gray-800 hover:bg-yellow-50 rounded-md">Contact</a>
+           </div>
+       </div>
+   </nav>
+
+   <!-- Search Modal -->
+   <div id="search-modal" class="fixed inset-0 bg-black/50 z-50 hidden flex items-center justify-center p-4">
+       <div class="bg-white w-full max-w-2xl rounded-2xl p-6 shadow-2xl transform transition-all">
+           <div class="flex justify-between items-center mb-4">
+               <h3 class="text-xl serif-font text-gray-800">Search Collection</h3>
+               <button onclick="toggleSearch()" class="p-2 hover:bg-gray-100 rounded-full">
+                   <i data-lucide="x" class="w-6 h-6"></i>
+               </button>
+           </div>
+           <div class="relative">
+               <input type="text" placeholder="Search for suits, fabrics, or styles..." 
+                   class="w-full pl-12 pr-4 py-4 border-2 border-yellow-200 rounded-xl focus:outline-none focus:border-yellow-600 text-lg">
+               <i data-lucide="search" class="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5"></i>
+           </div>
+           <div class="mt-4 flex gap-2 flex-wrap">
+               <span class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm cursor-pointer hover:bg-yellow-200">Phulkari</span>
+               <span class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm cursor-pointer hover:bg-yellow-200">Patiala</span>
+               <span class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm cursor-pointer hover:bg-yellow-200">Anarkali</span>
+               <span class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm cursor-pointer hover:bg-yellow-200">Silk</span>
+           </div>
+       </div>
+   </div>
+
+   <!-- Cart Sidebar -->
+   <div id="cart-sidebar" class="fixed inset-y-0 right-0 w-full md:w-96 bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300">
+       <div class="h-full flex flex-col">
+           <div class="p-6 border-b border-gray-200 flex justify-between items-center bg-gradient-to-r from-yellow-50 to-white">
+               <h3 class="text-2xl serif-font text-gray-800">Your Bag</h3>
+               <button onclick="toggleCart()" class="p-2 hover:bg-gray-100 rounded-full">
+                   <i data-lucide="x" class="w-6 h-6"></i>
+               </button>
+           </div>
+           <div id="cart-items" class="flex-1 overflow-y-auto p-6 space-y-4">
+               <div class="text-center text-gray-500 mt-10">
+                   <i data-lucide="shopping-bag" class="w-16 h-16 mx-auto mb-4 text-gray-300"></i>
+                   <p>Your bag is empty</p>
+                   <button onclick="toggleCart(); document.getElementById('collections').scrollIntoView({behavior: 'smooth'})" 
+                       class="mt-4 text-yellow-700 hover:text-yellow-900 font-medium">Continue Shopping</button>
+               </div>
+           </div>
+           <div class="p-6 border-t border-gray-200 bg-gray-50">
+               <div class="flex justify-between mb-4 text-lg font-semibold">
+                   <span>Total</span>
+                   <span id="cart-total">$0.00</span>
+               </div>
+               <button class="w-full btn-primary text-white py-4 rounded-xl font-semibold shadow-lg">
+                   Checkout
+               </button>
+           </div>
+       </div>
+   </div>
+
+   <!-- Hero Section -->
+   <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+       <!-- Background Elements -->
+       <div class="absolute inset-0 z-0">
+           <div class="absolute top-20 left-10 w-72 h-72 bg-yellow-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float"></div>
+           <div class="absolute bottom-20 right-10 w-96 h-96 bg-red-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float" style="animation-delay: 2s;"></div>
+           <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cream-paper.png')] opacity-40"></div>
+       </div>
+
+       <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+           <!-- Text Content -->
+           <div class="text-center md:text-left space-y-6 fade-in-up">
+               <div class="inline-block px-4 py-2 bg-yellow-100 rounded-full text-yellow-800 text-sm font-semibold tracking-wider mb-2">
+                   ✨ New Spring Collection 2024
+               </div>
+               <h1 class="text-5xl md:text-7xl font-bold text-gray-900 leading-tight serif-font">
+                   Embrace the <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-600 to-red-800">Royal</span> Elegance
+               </h1>
+               <p class="text-xl text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
+                   Discover authentic Punjabi craftsmanship with our curated collection of Phulkari, Patiala suits, and contemporary ethnic wear.
+               </p>
+               <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
+                   <button onclick="document.getElementById('collections').scrollIntoView({behavior: 'smooth'})" 
+                       class="btn-primary text-white px-8 py-4 rounded-full font-semibold text-lg shadow-xl flex items-center justify-center gap-2 group">
+                       Explore Collection
+                       <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                   </button>
+                   <button onclick="document.getElementById('new-arrivals').scrollIntoView({behavior: 'smooth'})" 
+                       class="px-8 py-4 rounded-full font-semibold text-lg border-2 border-gray-800 hover:bg-gray-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                       New Arrivals
+                   </button>
+               </div>
+               
+               <!-- Stats -->
+               <div class="grid grid-cols-3 gap-6 pt-8 border-t border-gray-300 mt-8">
+                   <div>
+                       <div class="text-3xl font-bold text-gray-900 serif-font">25+</div>
+                       <div class="text-sm text-gray-600">Years Legacy</div>
+                   </div>
+                   <div>
+                       <div class="text-3xl font-bold text-gray-900 serif-font">10k+</div>
+                       <div class="text-sm text-gray-600">Happy Clients</div>
+                   </div>
+                   <div>
+                       <div class="text-3xl font-bold text-gray-900 serif-font">100%</div>
+                       <div class="text-sm text-gray-600">Handcrafted</div>
+                   </div>
+               </div>
+           </div>
+
+           <!-- Hero Image -->
+           <div class="relative fade-in-up" style="animation-delay: 0.2s;">
+               <div class="relative rounded-3xl overflow-hidden shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                   <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&auto=format&fit=crop&q=80" 
+                       alt="Punjabi Traditional Wear" 
+                       class="w-full h-[600px] object-cover elegant-mask">
+                   <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+                   <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-sm p-4 rounded-xl">
+                       <div class="flex items-center gap-4">
+                           <div class="w-12 h-12 rounded-full bg-yellow-100 flex items-center justify-center">
+                               <i data-lucide="sparkles" class="w-6 h-6 text-yellow-700"></i>
+                           </div>
+                           <div>
+                               <p class="font-semibold text-gray-900">Featured: Phulkari Collection</p>
+                               <p class="text-sm text-gray-600">Authentic embroidery from Punjab</p>
+                           </div>
+                       </div>
+                   </div>
+               </div>
+               <!-- Floating Badge -->
+               <div class="absolute -top-6 -right-6 bg-white p-4 rounded-2xl shadow-xl animate-float">
+                   <div class="flex items-center gap-2">
+                       <div class="flex -space-x-2">
+                           <div class="w-8 h-8 rounded-full bg-red-400 border-2 border-white"></div>
+                           <div class="w-8 h-8 rounded-full bg-yellow-400 border-2 border-white"></div>
+                           <div class="w-8 h-8 rounded-full bg-green-400 border-2 border-white"></div>
+                       </div>
+                       <span class="text-sm font-semibold text-gray-800">Trending Now</span>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
+
+   <!-- Featured Categories -->
+   <section id="collections" class="py-20 bg-white">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="text-center mb-16">
+               <span class="text-yellow-700 font-semibold tracking-widest uppercase text-sm">Curated Selection</span>
+               <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mt-2 serif-font">Our Collections</h2>
+               <div class="w-24 h-1 bg-gradient-to-r from-yellow-600 to-red-800 mx-auto mt-4 rounded-full"></div>
+           </div>
+
+           <div class="grid md:grid-cols-3 gap-8">
+               <!-- Category 1: Phulkari -->
+               <div class="group relative overflow-hidden rounded-2xl cursor-pointer hover-lift" onclick="filterCategory('phulkari')">
+                   <div class="aspect-[4/5] overflow-hidden">
+                       <img src="https://images.unsplash.com/photo-1610030469628-3e9baf6f72a5?w=600&auto=format&fit=crop&q=80" 
+                           alt="Phulkari Collection" 
+                           class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                   </div>
+                   <div class="absolute inset-0 product-overlay flex flex-col justify-end p-6">
+                       <h3 class="text-2xl font-bold text-white serif-font mb-1">Phulkari Suits</h3>
+                       <p class="text-white/80 text-sm mb-4">Traditional flower work embroidery</p>
+                       <button class="bg-white/20 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white hover:text-gray-900 transition-all w-fit">
+                           View Collection
+                       </button>
+                   </div>
+               </div>
+
+               <!-- Category 2: Patiala -->
+               <div class="group relative overflow-hidden rounded-2xl cursor-pointer hover-lift" onclick="filterCategory('patiala')">
+                   <div class="aspect-[4/5] overflow-hidden">
+                       <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=600&auto=format&fit=crop&q=80" 
+                           alt="Patiala Collection" 
+                           class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                   </div>
+                   <div class="absolute inset-0 product-overlay flex flex-col justify-end p-6">
+                       <h3 class="text-2xl font-bold text-white serif-font mb-1">Patiala Suits</h3>
+                       <p class="text-white/80 text-sm mb-4">Royal pleated salwar elegance</p>
+                       <button class="bg-white/20 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white hover:text-gray-900 transition-all w-fit">
+                           View Collection
+                       </button>
+                   </div>
+               </div>
+
+               <!-- Category 3: Anarkali -->
+               <div class="group relative overflow-hidden rounded-2xl cursor-pointer hover-lift" onclick="filterCategory('anarkali')">
+                   <div class="aspect-[4/5] overflow-hidden">
+                       <img src="https://images.unsplash.com/photo-1583391733956-375e802ace16?w=600&auto=format&fit=crop&q=80" 
+                           alt="Anarkali Collection" 
+                           class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                   </div>
+                   <div class="absolute inset-0 product-overlay flex flex-col justify-end p-6">
+                       <h3 class="text-2xl font-bold text-white serif-font mb-1">Anarkali Suits</h3>
+                       <p class="text-white/80 text-sm mb-4">Flowing floor-length grandeur</p>
+                       <button class="bg-white/20 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white hover:text-gray-900 transition-all w-fit">
+                           View Collection
+                       </button>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
+
+   <!-- New Arrivals / Products Grid -->
+   <section id="new-arrivals" class="py-20 bg-gradient-to-b from-white to-yellow-50/30">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+               <div>
+                   <span class="text-yellow-700 font-semibold tracking-widest uppercase text-sm">Just Landed</span>
+                   <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mt-2 serif-font">New Arrivals</h2>
+               </div>
+               
+               <!-- Filter Tabs -->
+               <div class="flex gap-2 mt-4 md:mt-0 overflow-x-auto pb-2">
+                   <button onclick="filterProducts('all')" class="filter-btn active px-6 py-2 rounded-full border-2 border-gray-800 bg-gray-800 text-white font-medium transition-all whitespace-nowrap" data-filter="all">All</button>
+                   <button onclick="filterProducts('phulkari')" class="filter-btn px-6 py-2 rounded-full border-2 border-gray-300 hover:border-gray-800 font-medium transition-all whitespace-nowrap" data-filter="phulkari">Phulkari</button>
+                   <button onclick="filterProducts('patiala')" class="filter-btn px-6 py-2 rounded-full border-2 border-gray-300 hover:border-gray-800 font-medium transition-all whitespace-nowrap" data-filter="patiala">Patiala</button>
+                   <button onclick="filterProducts('anarkali')" class="filter-btn px-6 py-2 rounded-full border-2 border-gray-300 hover:border-gray-800 font-medium transition-all whitespace-nowrap" data-filter="anarkali">Anarkali</button>
+               </div>
+           </div>
+
+           <!-- Products Grid -->
+           <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+               <!-- Products will be injected here by JavaScript -->
+           </div>
+
+           <div class="text-center mt-12">
+               <button class="px-8 py-3 border-2 border-gray-800 rounded-full font-semibold hover:bg-gray-800 hover:text-white transition-all">
+                   View All Products
+               </button>
+           </div>
+       </div>
+   </section>
+
+   <!-- About / Heritage Section -->
+   <section id="about" class="py-20 bg-white relative overflow-hidden">
+       <div class="absolute top-0 left-0 w-full h-full opacity-5">
+           <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,_rgba(212,175,55,0.3)_0%,_transparent_70%)]"></div>
+       </div>
+       
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+           <div class="grid md:grid-cols-2 gap-16 items-center">
+               <div class="relative">
+                   <div class="grid grid-cols-2 gap-4">
+                       <img src="https://images.unsplash.com/photo-1609234656388-0ff363383899?w=400&auto=format&fit=crop&q=80" 
+                           alt="Embroidery Work" 
+                           class="rounded-2xl shadow-lg transform translate-y-8">
+                       <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&auto=format&fit=crop&q=80" 
+                           alt="Traditional Wear" 
+                           class="rounded-2xl shadow-lg">
+                   </div>
+                   <div class="absolute -bottom-6 -right-6 bg-yellow-600 text-white p-6 rounded-2xl shadow-xl">
+                       <div class="text-3xl font-bold serif-font">Since</div>
+                       <div class="text-5xl font-bold serif-font">1995</div>
+                   </div>
+               </div>
+
+               <div class="space-y-6">
+                   <span class="text-yellow-700 font-semibold tracking-widest uppercase text-sm">Our Heritage</span>
+                   <h2 class="text-4xl md:text-5xl font-bold text-gray-900 serif-font leading-tight">
+                       Preserving the Art of <span class="text-yellow-700">Punjabi</span> Craftsmanship
+                   </h2>
+                   <p class="text-gray-600 text-lg leading-relaxed">
+                       For over two decades, Punjabi Clothing House has been the guardian of authentic Punjabi textile traditions. We work directly with artisan families across Punjab to bring you handcrafted Phulkari, intricate mirror work, and the finest silk fabrics.
+                   </p>
+                   <p class="text-gray-600 text-lg leading-relaxed">
+                       Every piece tells a story of cultural heritage, from the wheat fields of Patiala to the vibrant festivals of Amritsar. Our commitment is to keep these traditions alive while embracing contemporary elegance.
+                   </p>
+                   
+                   <div class="grid grid-cols-2 gap-6 pt-4">
+                       <div class="flex items-start gap-3">
+                           <div class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center flex-shrink-0">
+                               <i data-lucide="heart" class="w-5 h-5 text-yellow-700"></i>
+                           </div>
+                           <div>
+                               <h4 class="font-semibold text-gray-900">Handcrafted</h4>
+                               <p class="text-sm text-gray-600">Every stitch by skilled artisans</p>
+                           </div>
+                       </div>
+                       <div class="flex items-start gap-3">
+                           <div class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center flex-shrink-0">
+                               <i data-lucide="leaf" class="w-5 h-5 text-yellow-700"></i>
+                           </div>
+                           <div>
+                               <h4 class="font-semibold text-gray-900">Sustainable</h4>
+                               <p class="text-sm text-gray-600">Eco-friendly natural fabrics</p>
+                           </div>
+                       </div>
+                       <div class="flex items-start gap-3">
+                           <div class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center flex-shrink-0">
+                               <i data-lucide="truck" class="w-5 h-5 text-yellow-700"></i>
+                           </div>
+                           <div>
+                               <h4 class="font-semibold text-gray-900">Global Shipping</h4>
+                               <p class="text-sm text-gray-600">Delivered worldwide with care</p>
+                           </div>
+                       </div>
+                       <div class="flex items-start gap-3">
+                           <div class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center flex-shrink-0">
+                               <i data-lucide="shield-check" class="w-5 h-5 text-yellow-700"></i>
+                           </div>
+                           <div>
+                               <h4 class="font-semibold text-gray-900">Authentic</h4>
+                               <p class="text-sm text-gray-600">Certified traditional techniques</p>
+                           </div>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
+
+   <!-- Testimonials -->
+   <section class="py-20 bg-gradient-to-r from-red-900 to-red-800 text-white relative overflow-hidden">
+       <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+           <div class="text-center mb-16">
+               <h2 class="text-4xl font-bold serif-font mb-4">What Our Clients Say</h2>
+               <div class="w-24 h-1 bg-yellow-400 mx-auto rounded-full"></div>
+           </div>
+
+           <div class="grid md:grid-cols-3 gap-8">
+               <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+                   <div class="flex gap-1 mb-4">
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                   </div>
+                   <p class="text-white/90 mb-6 italic">"The Phulkari dupatta I ordered exceeded all expectations. The embroidery is exquisite and the colors are vibrant. Truly authentic craftsmanship!"</p>
+                   <div class="flex items-center gap-3">
+                       <div class="w-12 h-12 rounded-full bg-yellow-400 flex items-center justify-center text-red-900 font-bold">PJ</div>
+                       <div>
+                           <div class="font-semibold">Priya J.</div>
+                           <div class="text-sm text-white/70">Toronto, Canada</div>
+                       </div>
+                   </div>
+               </div>
+
+               <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+                   <div class="flex gap-1 mb-4">
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                   </div>
+                   <p class="text-white/90 mb-6 italic">"I ordered a custom Patiala suit for my wedding. The fit was perfect and the fabric quality is unmatched. Thank you for making my day special!"</p>
+                   <div class="flex items-center gap-3">
+                       <div class="w-12 h-12 rounded-full bg-yellow-400 flex items-center justify-center text-red-900 font-bold">AK</div>
+                       <div>
+                           <div class="font-semibold">Amrit K.</div>
+                           <div class="text-sm text-white/70">London, UK</div>
+                       </div>
+                   </div>
+               </div>
+
+               <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+                   <div class="flex gap-1 mb-4">
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                       <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                   </div>
+                   <p class="text-white/90 mb-6 italic">"Fast shipping to the US and the packaging was beautiful. The Anarkali suit I bought gets compliments every time I wear it. Highly recommend!"</p>
+                   <div class="flex items-center gap-3">
+                       <div class="w-12 h-12 rounded-full bg-yellow-400 flex items-center justify-center text-red-900 font-bold">SM</div>
+                       <div>
+                           <div class="font-semibold">Simran M.</div>
+                           <div class="text-sm text-white/70">New York, USA</div>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
+
+   <!-- Newsletter -->
+   <section class="py-20 bg-yellow-50">
+       <div class="max-w-4xl mx-auto px-4 text-center">
+           <div class="w-16 h-16 bg-yellow-600 rounded-full flex items-center justify-center mx-auto mb-6">
+               <i data-lucide="mail" class="w-8 h-8 text-white"></i>
+           </div>
+           <h2 class="text-3xl md:text-4xl font-bold text-gray-900 serif-font mb-4">Join Our Family</h2>
+           <p class="text-gray-600 mb-8 text-lg">Subscribe to receive exclusive offers, early access to new collections, and stories from our artisans.</p>
+           
+           <form onsubmit="handleSubscribe(event)" class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+               <input type="email" placeholder="Enter your email" required
+                   class="flex-1 px-6 py-4 rounded-full border-2 border-gray-200 focus:border-yellow-600 focus:outline-none text-lg">
+               <button type="submit" class="btn-gold text-white px-8 py-4 rounded-full font-semibold shadow-lg whitespace-nowrap">
+                   Subscribe
+               </button>
+           </form>
+           <p class="text-sm text-gray-500 mt-4">By subscribing, you agree to our Privacy Policy. Unsubscribe anytime.</p>
+       </div>
+   </section>
+
+   <!-- Footer -->
+   <footer id="contact" class="bg-gray-900 text-white pt-20 pb-10">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="grid md:grid-cols-4 gap-12 mb-16">
+               <!-- Brand -->
+               <div class="space-y-4">
+                   <div class="flex items-center gap-3">
+                       <div class="w-10 h-10 rounded-full bg-yellow-600 flex items-center justify-center text-white font-bold serif-font">P</div>
+                       <span class="text-xl font-bold serif-font">Punjabi Clothing House</span>
+                   </div>
+                   <p class="text-gray-400 leading-relaxed">Authentic Punjabi fashion bringing traditional craftsmanship to the modern wardrobe since 1995.</p>
+                   <div class="flex gap-4">
+                       <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-yellow-600 transition-colors">
+                           <i data-lucide="instagram" class="w-5 h-5"></i>
+                       </a>
+                       <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-yellow-600 transition-colors">
+                           <i data-lucide="facebook" class="w-5 h-5"></i>
+                       </a>
+                       <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-yellow-600 transition-colors">
+                           <i data-lucide="twitter" class="w-5 h-5"></i>
+                       </a>
+                   </div>
+               </div>
+
+               <!-- Quick Links -->
+               <div>
+                   <h4 class="text-lg font-semibold mb-6 text-yellow-400">Quick Links</h4>
+                   <ul class="space-y-3 text-gray-400">
+                       <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                       <li><a href="#collections" class="hover:text-white transition-colors">Collections</a></li>
+                       <li><a href="#new-arrivals" class="hover:text-white transition-colors">New Arrivals</a></li>
+                       <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                       <li><a href="#" class="hover:text-white transition-colors">Size Guide</a></li>
+                   </ul>
+               </div>
+
+               <!-- Customer Service -->
+               <div>
+                   <h4 class="text-lg font-semibold mb-6 text-yellow-400">Customer Care</h4>
+                   <ul class="space-y-3 text-gray-400">
+                       <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+                       <li><a href="#" class="hover:text-white transition-colors">Shipping Info</a></li>
+                       <li><a href="#" class="hover:text-white transition-colors">Returns & Exchanges</a></li>
+                       <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                       <li><a href="#" class="hover:text-white transition-colors">Track Order</a></li>
+                   </ul>
+               </div>
+
+               <!-- Contact -->
+               <div>
+                   <h4 class="text-lg font-semibold mb-6 text-yellow-400">Contact Us</h4>
+                   <ul class="space-y-4 text-gray-400">
+                       <li class="flex items-start gap-3">
+                           <i data-lucide="map-pin" class="w-5 h-5 text-yellow-600 flex-shrink-0 mt-1"></i>
+                           <span>123 Fashion Street, Ludhiana, Punjab, India 141001</span>
+                       </li>
+                       <li class="flex items-center gap-3">
+                           <i data-lucide="phone" class="w-5 h-5 text-yellow-600"></i>
+                           <span>+91 98765 43210</span>
+                       </li>
+                       <li class="flex items-center gap-3">
+                           <i data-lucide="mail" class="w-5 h-5 text-yellow-600"></i>
+                           <span>hello@punjabiclothing.house</span>
+                       </li>
+                   </ul>
+               </div>
+           </div>
+
+           <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+               <p class="text-gray-500 text-sm">&copy; 2024 Punjabi Clothing House. All rights reserved.</p>
+               <div class="flex gap-6 text-sm text-gray-500">
+                   <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                   <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+               </div>
+           </div>
+       </div>
+   </footer>
+
+   <!-- Product Modal -->
+   <div id="product-modal" class="fixed inset-0 bg-black/60 z-50 hidden flex items-center justify-center p-4 backdrop-blur-sm">
+       <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl transform transition-all">
+           <div class="grid md:grid-cols-2">
+               <div class="relative h-96 md:h-full">
+                   <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+                   <button onclick="closeProductModal()" class="absolute top-4 left-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors md:hidden">
+                       <i data-lucide="x" class="w-6 h-6"></i>
+                   </button>
+               </div>
+               <div class="p-8 md:p-12 space-y-6">
+                   <button onclick="closeProductModal()" class="absolute top-4 right-4 w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors hidden md:flex">
+                       <i data-lucide="x" class="w-6 h-6"></i>
+                   </button>
+                   
+                   <div>
+                       <span id="modal-category" class="text-yellow-700 font-semibold text-sm tracking-wider uppercase"></span>
+                       <h2 id="modal-title" class="text-3xl font-bold text-gray-900 serif-font mt-2"></h2>
+                       <div class="flex items-center gap-2 mt-2">
+                           <div class="flex text-yellow-500">
+                               <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                               <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                               <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                               <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                               <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                           </div>
+                           <span class="text-gray-500 text-sm">(48 reviews)</span>
+                       </div>
+                   </div>
+
+                   <p id="modal-price" class="text-3xl font-bold text-gray-900"></p>
+
+                   <p class="text-gray-600 leading-relaxed">
+                       Handcrafted with love using traditional techniques passed down through generations. 
+                       Features intricate embroidery and premium quality fabric that ensures both comfort and elegance.
+                   </p>
+
+                   <div class="space-y-3">
+                       <label class="font-semibold text-gray-900">Size</label>
+                       <div class="flex gap-3">
+                           <button class="size-btn w-12 h-12 rounded-lg border-2 border-gray-300 hover:border-yellow-600 focus:border-yellow-600 focus:bg-yellow-50 font-medium transition-all" onclick="selectSize(this)">XS</button>
+                           <button class="size-btn w-12 h-12 rounded-lg border-2 border-gray-300 hover:border-yellow-600 focus:border-yellow-600 focus:bg-yellow-50 font-medium transition-all" onclick="selectSize(this)">S</button>
+                           <button class="size-btn w-12 h-12 rounded-lg border-2 border-gray-300 hover:border-yellow-600 focus:border-yellow-600 focus:bg-yellow-50 font-medium transition-all" onclick="selectSize(this)">M</button>
+                           <button class="size-btn w-12 h-12 rounded-lg border-2 border-gray-300 hover:border-yellow-600 focus:border-yellow-600 focus:bg-yellow-50 font-medium transition-all" onclick="selectSize(this)">L</button>
+                           <button class="size-btn w-12 h-12 rounded-lg border-2 border-gray-300 hover:border-yellow-600 focus:border-yellow-600 focus:bg-yellow-50 font-medium transition-all" onclick="selectSize(this)">XL</button>
+                       </div>
+                   </div>
+
+                   <div class="space-y-3">
+                       <label class="font-semibold text-gray-900">Color</label>
+                       <div class="flex gap-3">
+                           <button class="w-10 h-10 rounded-full bg-red-700 border-4 border-white shadow-md hover:scale-110 transition-transform ring-2 ring-transparent hover:ring-gray-300"></button>
+                           <button class="w-10 h-10 rounded-full bg-yellow-600 border-4 border-white shadow-md hover:scale-110 transition-transform ring-2 ring-transparent hover:ring-gray-300"></button>
+                           <button class="w-10 h-10 rounded-full bg-green-700 border-4 border-white shadow-md hover:scale-110 transition-transform ring-2 ring-transparent hover:ring-gray-300"></button>
+                           <button class="w-10 h-10 rounded-full bg-blue-800 border-4 border-white shadow-md hover:scale-110 transition-transform ring-2 ring-transparent hover:ring-gray-300"></button>
+                       </div>
+                   </div>
+
+                   <div class="flex gap-4 pt-4">
+                       <div class="flex items-center border-2 border-gray-300 rounded-xl">
+                           <button onclick="adjustQty(-1)" class="px-4 py-3 hover:bg-gray-100 rounded-l-xl transition-colors">
+                               <i data-lucide="minus" class="w-4 h-4"></i>
+                           </button>
+                           <span id="modal-qty" class="px-4 py-3 font-semibold w-12 text-center">1</span>
+                           <button onclick="adjustQty(1)" class="px-4 py-3 hover:bg-gray-100 rounded-r-xl transition-colors">
+                               <i data-lucide="plus" class="w-4 h-4"></i>
+                           </button>
+                       </div>
+                       <button onclick="addToCartFromModal()" class="flex-1 btn-primary text-white py-4 rounded-xl font-semibold shadow-lg flex items-center justify-center gap-2">
+                           <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                           Add to Bag
+                       </button>
+                   </div>
+
+                   <div class="pt-6 border-t border-gray-200 grid grid-cols-3 gap-4 text-center">
+                       <div>
+                           <i data-lucide="truck" class="w-6 h-6 mx-auto mb-2 text-gray-400"></i>
+                           <span class="text-xs text-gray-500">Free Shipping</span>
+                       </div>
+                       <div>
+                           <i data-lucide="refresh-cw" class="w-6 h-6 mx-auto mb-2 text-gray-400"></i>
+                           <span class="text-xs text-gray-500">Easy Returns</span>
+                       </div>
+                       <div>
+                           <i data-lucide="shield" class="w-6 h-6 mx-auto mb-2 text-gray-400"></i>
+                           <span class="text-xs text-gray-500">Secure Pay</span>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </div>
+
+   <!-- Toast Notification -->
+   <div id="toast" class="fixed bottom-6 right-6 bg-gray-900 text-white px-6 py-4 rounded-xl shadow-2xl transform translate-y-24 transition-transform duration-300 z-50 flex items-center gap-3">
+       <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center">
+           <i data-lucide="check" class="w-5 h-5 text-white"></i>
+       </div>
+       <div>
+           <div class="font-semibold">Added to Bag!</div>
+           <div class="text-sm text-gray-300" id="toast-message">Product added successfully</div>
+       </div>
+   </div>
+
+   <script>
+       // Initialize Lucide Icons
+       lucide.createIcons();
+
+       // Product Data
+       const products = [
+           {
+               id: 1,
+               name: "Royal Red Phulkari Suit",
+               category: "phulkari",
+               price: 189,
+               image: "https://images.unsplash.com/photo-1610030469628-3e9baf6f72a5?w=600&auto=format&fit=crop&q=80",
+               tag: "Bestseller"
+           },
+           {
+               id: 2,
+               name: "Mustard Patiala Salwar",
+               category: "patiala",
+               price: 145,
+               image: "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=600&auto=format&fit=crop&q=80",
+               tag: "New"
+           },
+           {
+               id: 3,
+               name: "Green Silk Anarkali",
+               category: "anarkali",
+               price: 225,
+               image: "https://images.unsplash.com/photo-1583391733956-375e802ace16?w=600&auto=format&fit=crop&q=80",
+               tag: "Premium"
+           },
+           {
+               id: 4,
+               name: "Blue Embroidered Set",
+               category: "phulkari",
+               price: 165,
+               image: "https://images.unsplash.com/photo-1609234656388-0ff363383899?w=600&auto=format&fit=crop&q=80",
+               tag: null
+           },
+           {
+               id: 5,
+               name: "Pink Floral Patiala",
+               category: "patiala",
+               price: 135,
+               image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&auto=format&fit=crop&q=80",
+               tag: "Sale"
+           },
+           {
+               id: 6,
+               name: "Gold Zari Anarkali",
+               category: "anarkali",
+               price: 295,
+               image: "https://images.unsplash.com/photo-1610030469668-8e9baf6f72a5?w=600&auto=format&fit=crop&q=80",
+               tag: "Limited"
+           },
+           {
+               id: 7,
+               name: "Orange Phulkari Dupatta",
+               category: "phulkari",
+               price: 85,
+               image: "https://images.unsplash.com/photo-1609234656388-0ff363383899?w=600&auto=format&fit=crop&q=80",
+               tag: null
+           },
+           {
+               id: 8,
+               name: "Black Mirror Work Suit",
+               category: "patiala",
+               price: 175,
+               image: "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=600&auto=format&fit=crop&q=80",
+               tag: "Trending"
+           }
+       ];
+
+       let cart = [];
+       let currentModalProduct = null;
+       let currentQty = 1;
+
+       // Render Products
+       function renderProducts(filter = 'all') {
+           const grid = document.getElementById('products-grid');
+           grid.innerHTML = '';
+           
+           const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+           
+           filtered.forEach((product, index) => {
+               const card = document.createElement('div');
+               card.className = 'group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-lift border border-gray-100';
+               card.style.animation = `fadeInUp 0.5s ease-out forwards ${index * 0.1}s`;
+               card.style.opacity = '0';
+               
+               card.innerHTML = `
+                   <div class="relative aspect-[3/4] overflow-hidden bg-gray-100">
+                       <img src="${product.image}" alt="${product.name}" 
+                           class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                       ${product.tag ? `<span class="absolute top-4 left-4 bg-yellow-600 text-white px-3 py-1 rounded-full text-xs font-semibold">${product.tag}</span>` : ''}
+                       <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                           <button onclick="openProductModal(${product.id})" 
+                               class="bg-white text-gray-900 px-6 py-3 rounded-full font-semibold transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:bg-yellow-50">
+                               Quick View
+                           </button>
+                       </div>
+                       <button onclick="addToCart(${product.id})" 
+                           class="absolute bottom-4 right-4 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center transform translate-y-16 group-hover:translate-y-0 transition-all duration-300 hover:bg-yellow-600 hover:text-white">
+                           <i data-lucide="plus" class="w-6 h-6"></i>
+                       </button>
+                   </div>
+                   <div class="p-5">
+                       <div class="text-xs text-yellow-700 font-semibold uppercase tracking-wider mb-1">${product.category}</div>
+                       <h3 class="font-semibold text-gray-900 text-lg mb-2 group-hover:text-yellow-700 transition-colors cursor-pointer" onclick="openProductModal(${product.id})">${product.name}</h3>
+                       <div class="flex items-center justify-between">
+                           <span class="text-xl font-bold text-gray-900">$${product.price}</span>
+                           <div class="flex text-yellow-500 text-xs">
+                               <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                               <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                               <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                               <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                               <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                           </div>
+                       </div>
+                   </div>
+               `;
+               grid.appendChild(card);
+           });
+           
+           lucide.createIcons();
+           
+           // Trigger animations
+           setTimeout(() => {
+               document.querySelectorAll('#products-grid > div').forEach(el => {
+                   el.style.opacity = '1';
+               });
+           }, 100);
+       }
+
+       // Filter Functions
+       function filterProducts(category) {
+           // Update buttons
+           document.querySelectorAll('.filter-btn').forEach(btn => {
+               if(btn.dataset.filter === category) {
+                   btn.classList.add('bg-gray-800', 'text-white', 'border-gray-800');
+                   btn.classList.remove('border-gray-300');
+               } else {
+                   btn.classList.remove('bg-gray-800', 'text-white', 'border-gray-800');
+                   btn.classList.add('border-gray-300');
+               }
+           });
+           
+           renderProducts(category);
+       }
+
+       function filterCategory(category) {
+           document.getElementById('new-arrivals').scrollIntoView({behavior: 'smooth'});
+           setTimeout(() => filterProducts(category), 500);
+       }
+
+       // Modal Functions
+       function openProductModal(productId) {
+           const product = products.find(p => p.id === productId);
+           if(!product) return;
+           
+           currentModalProduct = product;
+           currentQty = 1;
+           
+           document.getElementById('modal-img').src = product.image;
+           document.getElementById('modal-category').textContent = product.category;
+           document.getElementById('modal-title').textContent = product.name;
+           document.getElementById('modal-price').textContent = `$${product.price}`;
+           document.getElementById('modal-qty').textContent = '1';
+           
+           document.getElementById('product-modal').classList.remove('hidden');
+           document.body.style.overflow = 'hidden';
+           lucide.createIcons();
+       }
+
+       function closeProductModal() {
+           document.getElementById('product-modal').classList.add('hidden');
+           document.body.style.overflow = '';
+           currentModalProduct = null;
+       }
+
+       function selectSize(btn) {
+           document.querySelectorAll('.size-btn').forEach(b => {
+               b.classList.remove('border-yellow-600', 'bg-yellow-50');
+               b.classList.add('border-gray-300');
+           });
+           btn.classList.remove('border-gray-300');
+           btn.classList.add('border-yellow-600', 'bg-yellow-50');
+       }
+
+       function adjustQty(delta) {
+           currentQty = Math.max(1, currentQty + delta);
+           document.getElementById('modal-qty').textContent = currentQty;
+       }
+
+       // Cart Functions
+       function addToCart(productId, qty = 1) {
+           const product = products.find(p => p.id === productId);
+           if(!product) return;
+           
+           const existing = cart.find(item => item.id === productId);
+           if(existing) {
+               existing.qty += qty;
+           } else {
+               cart.push({...product, qty});
+           }
+           
+           updateCartUI();
+           showToast(`${product.name} added to your bag`);
+           
+           // Animate cart icon
+           const cartBtn = document.querySelector('[onclick="toggleCart()"]');
+           cartBtn.classList.add('scale-110');
+           setTimeout(() => cartBtn.classList.remove('scale-110'), 200);
+       }
+
+       function addToCartFromModal() {
+           if(currentModalProduct) {
+               addToCart(currentModalProduct.id, currentQty);
+               closeProductModal();
+           }
+       }
+
+       function removeFromCart(productId) {
+           cart = cart.filter(item => item.id !== productId);
+           updateCartUI();
+       }
+
+       function updateCartUI() {
+           const count = cart.reduce((sum, item) => sum + item.qty, 0);
+           const total = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+           
+           document.getElementById('cart-count').textContent = count;
+           document.getElementById('cart-total').textContent = `$${total.toFixed(2)}`;
+           
+           const cartItems = document.getElementById('cart-items');
+           if(cart.length === 0) {
+               cartItems.innerHTML = `
+                   <div class="text-center text-gray-500 mt-10">
+                       <i data-lucide="shopping-bag" class="w-16 h-16 mx-auto mb-4 text-gray-300"></i>
+                       <p>Your bag is empty</p>
+                       <button onclick="toggleCart(); document.getElementById('collections').scrollIntoView({behavior: 'smooth'})" 
+                           class="mt-4 text-yellow-700 hover:text-yellow-900 font-medium">Continue Shopping</button>
+                   </div>
+               `;
+           } else {
+               cartItems.innerHTML = cart.map(item => `
+                   <div class="flex gap-4 bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                       <img src="${item.image}" alt="${item.name}" class="w-20 h-24 object-cover rounded-lg">
+                       <div class="flex-1">
+                           <h4 class="font-semibold text-gray-900 line-clamp-1">${item.name}</h4>
+                           <p class="text-sm text-gray-500 mb-2">${item.category}</p>
+                           <div class="flex items-center justify-between">
+                               <span class="font-bold text-gray-900">$${item.price} x ${item.qty}</span>
+                               <button onclick="removeFromCart(${item.id})" class="text-red-500 hover:text-red-700 p-1">
+                                   <i data-lucide="trash-2" class="w-4 h-4"></i>
+                               </button>
+                           </div>
+                       </div>
+                   </div>
+               `).join('');
+           }
+           lucide.createIcons();
+       }
+
+       function toggleCart() {
+           const sidebar = document.getElementById('cart-sidebar');
+           if(sidebar.classList.contains('translate-x-full')) {
+               sidebar.classList.remove('translate-x-full');
+           } else {
+               sidebar.classList.add('translate-x-full');
+           }
+       }
+
+       // UI Toggles
+       function toggleSearch() {
+           const modal = document.getElementById('search-modal');
+           modal.classList.toggle('hidden');
+           if(!modal.classList.contains('hidden')) {
+               modal.querySelector('input').focus();
+           }
+       }
+
+       function toggleMobileMenu() {
+           document.getElementById('mobile-menu').classList.toggle('hidden');
+       }
+
+       function showToast(message) {
+           const toast = document.getElementById('toast');
+           document.getElementById('toast-message').textContent = message;
+           toast.classList.remove('translate-y-24');
+           setTimeout(() => {
+               toast.classList.add('translate-y-24');
+           }, 3000);
+       }
+
+       function handleSubscribe(e) {
+           e.preventDefault();
+           showToast('Welcome to the family! Check your inbox for a special discount.');
+           e.target.reset();
+       }
+
+       // Navbar Scroll Effect
+       window.addEventListener('scroll', () => {
+           const navbar = document.getElementById('navbar');
+           if(window.scrollY > 50) {
+               navbar.classList.add('shadow-md');
+           } else {
+               navbar.classList.remove('shadow-md');
+           }
+       });
+
+       // Close modal on outside click
+       document.getElementById('product-modal').addEventListener('click', (e) => {
+           if(e.target === e.currentTarget) closeProductModal();
+       });
+
+       document.getElementById('search-modal').addEventListener('click', (e) => {
+           if(e.target === e.currentTarget) toggleSearch();
+       });
+
+       // Initialize
+       renderProducts();
+
+       // Intersection Observer for scroll animations
+       const observerOptions = {
+           threshold: 0.1,
+           rootMargin: '0px 0px -50px 0px'
+       };
+
+       const observer = new IntersectionObserver((entries) => {
+           entries.forEach(entry => {
+               if(entry.isIntersecting) {
+                   entry.target.classList.add('fade-in-up');
+                   observer.unobserve(entry.target);
+               }
+           });
+       }, observerOptions);
+
+       document.querySelectorAll('section h2, section p').forEach(el => {
+           el.style.opacity = '0';
+           observer.observe(el);
+       });
+   </script>
+</body>
+</html>
